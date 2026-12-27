@@ -3,208 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plumbing Services | Ironbark Plumbing Melbourne</title>
-  <meta name="description" content="Emergency plumbing, blocked drains, hot water, leak detection and gas fitting across Melbourne&#39;s northern suburbs. Fixed-price quotes.">
-  <meta name="theme-color" content="#0d1b2a">
+  <title>Prices &amp; Services | Ironbark Plumbing Melbourne</title>
+  <meta name="description" content="Published fixed prices for blocked drains, hot water, leaks, gas fitting and emergency plumbing in Melbourne's northern suburbs.">
+  <meta name="theme-color" content="#0e2a30">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="demo-bar"><strong>Portfolio demo</strong> — Ironbark Plumbing is a fictional business.</div>
-
-  <header class="header">
-    <div class="container">
-      <a href="index.html" class="logo" aria-label="Ironbark Plumbing home">
-        <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.5s6.5 7 6.5 12a6.5 6.5 0 0 1-13 0c0-5 6.5-12 6.5-12z"/></svg></span>
-        <span>Ironbark<small>PLUMBING CO.</small></span>
+  <div class="ticker">
+    <div class="wrap">
+      <span><span class="dot"></span><strong><span data-onroad>3</span> plumbers</strong> on the road</span>
+      <span>Average arrival today <strong><span data-eta>41</span> min</strong></span>
+      <span>Coburg depot · Melbourne north</span>
+      <span class="demo">Portfolio demo · fictional business</span>
+    </div>
+  </div>
+  <header class="head">
+    <div class="wrap">
+      <a href="index.html" class="brand" aria-label="Ironbark Plumbing home">
+        <span class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 4v6h10a4 4 0 0 1 4 4v6"/><path d="M14 20h8"/></svg></span>
+        <span class="brand-word">IRONBARK<small>PLUMBING CO. · EST. 2010</small></span>
       </a>
-      <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav" aria-label="Main">
+      <button class="burger" aria-expanded="false" aria-controls="nav">MENU</button>
+      <nav class="nav" id="nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="services.html" aria-current="page">Services</a>
+        <a href="services.html" aria-current="page">Prices &amp; services</a>
         <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-        <a href="tel:0355500123" class="nav-phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 03 5550 0123</a>
-        <a href="contact.html" class="btn btn-primary btn-sm">Free quote</a>
+        <a href="contact.html">Book a job</a>
+        <a href="tel:0355500123" class="call"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 03 5550 0123</a>
       </nav>
     </div>
   </header>
-
   <main>
-    <section class="page-hero">
-      <img class="bg" src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&amp;fit=crop&amp;w=2000&amp;q=80" alt="">
-      <div class="container">
-        <div class="breadcrumb reveal"><a href="index.html">Home</a> / Services</div>
-        <h1 class="reveal reveal-d1">Plumbing services, done properly</h1>
-        <p class="lead reveal reveal-d2">Fixed-price quotes, licensed plumbers on every job and a 12-month workmanship guarantee.</p>
+    <section class="page-top">
+      <div class="wrap">
+        <div><span class="tag"><b>Prices &amp; services /</b> 6 job types</span><h1>Every job, priced up front.</h1></div>
+        <p class="lead">Each job type has a published starting price. We confirm the final fixed figure on site, and you approve it before we start.</p>
       </div>
     </section>
 
-    <nav class="jump" aria-label="Services">
-      <div class="container">
-        <a href="#emergency">Emergency</a>
-        <a href="#drains">Blocked drains</a>
-        <a href="#hot-water">Hot water</a>
-        <a href="#leaks">Leaks</a>
-        <a href="#gas">Gas fitting</a>
-        <a href="#renovations">Bathrooms &amp; kitchens</a>
-        <a href="#faq">FAQ</a>
-      </div>
-    </nav>
-
-    <section class="section" style="padding-top:40px;padding-bottom:40px">
-      <div class="container">
-        <div class="svc-row" id="emergency">
-          <div class="svc-media reveal"><img src="https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Water spraying from a broken tap" loading="lazy"></div>
-          <div class="reveal reveal-d1">
-            <span class="price-tag">Available 24/7</span>
-            <h2>Emergency plumbing</h2>
-            <p>When water is coming through the ceiling, you need someone now. Our emergency plumbers carry common parts in every van, so most jobs are fixed on the first visit.</p>
-            <ul class="ticks"><li>Burst and leaking pipes</li><li>Overflowing toilets</li><li>Sewer backups</li><li>No hot water</li><li>Gas leaks</li><li>Water main shut-offs</li></ul>
-            <a href="tel:0355500123" class="btn btn-primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call now</a>
-          </div>
-        </div>
-
-        <div class="svc-row" id="drains">
-          <div class="svc-media reveal"><img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Plumber clearing pipes under a sink" loading="lazy"></div>
-          <div class="reveal reveal-d1">
-            <span class="price-tag">From $189</span>
-            <h2>Blocked drains</h2>
-            <p>We don't just poke a hole through the blockage. A CCTV camera shows exactly what's causing it, so we fix the cause and you don't need us again next month.</p>
-            <ul class="ticks"><li>CCTV drain inspections</li><li>High-pressure jetting</li><li>Tree root removal</li><li>Pipe relining, no digging</li><li>Stormwater drains</li><li>Sinks and floor wastes</li></ul>
-            <a href="contact.html" class="link-arrow">Get a drain quote <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </div>
-
-        <div class="svc-row" id="hot-water">
-          <div class="svc-media reveal"><img src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Plumber connecting a hot water system" loading="lazy"></div>
-          <div class="reveal reveal-d1">
-            <span class="price-tag">Same-day replacement</span>
-            <h2>Hot water systems</h2>
-            <p>Repairs where they make sense, honest advice when it's time to replace. We explain the running costs of each option so you can choose what suits your home.</p>
-            <ul class="ticks"><li>Gas storage &amp; instantaneous</li><li>Electric systems</li><li>Heat pumps</li><li>Solar hot water</li><li>Tempering valves</li><li>Rebate advice</li></ul>
-            <a href="contact.html" class="link-arrow">Get a hot water quote <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </div>
-
-        <div class="svc-row" id="leaks">
-          <div class="svc-media reveal"><img src="https://images.unsplash.com/photo-1676210134050-6f12c6898395?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Plumber repairing a leaking toilet" loading="lazy"></div>
-          <div class="reveal reveal-d1">
-            <span class="price-tag">Non-invasive</span>
-            <h2>Leak detection &amp; repairs</h2>
-            <p>A sudden jump in your water bill usually means a hidden leak. Thermal imaging and acoustic equipment find it without tearing up floors or walls.</p>
-            <ul class="ticks"><li>Water bill investigations</li><li>Under-slab leaks</li><li>Leaking showers</li><li>Dripping taps &amp; cisterns</li><li>Pipe repairs</li><li>Pressure testing</li></ul>
-            <a href="contact.html" class="link-arrow">Book a leak check <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </div>
-
-        <div class="svc-row" id="gas">
-          <div class="svc-media reveal"><img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Gas and water pipes with valves" loading="lazy"></div>
-          <div class="reveal reveal-d1">
-            <span class="price-tag">Licensed gasfitters</span>
-            <h2>Gas fitting</h2>
-            <p>All gas work is done by licensed gasfitters and comes with a compliance certificate, so you know it's safe.</p>
-            <ul class="ticks"><li>Cooktop &amp; oven installs</li><li>Heater servicing</li><li>Gas leak detection</li><li>BBQ bayonets</li><li>Gas line extensions</li><li>Compliance certificates</li></ul>
-            <a href="contact.html" class="link-arrow">Get a gas quote <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </div>
-
-        <div class="svc-row" id="renovations">
-          <div class="svc-media reveal"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Modern renovated bathroom" loading="lazy"></div>
-          <div class="reveal reveal-d1">
-            <span class="price-tag">Free on-site quote</span>
-            <h2>Bathroom &amp; kitchen plumbing</h2>
-            <p>Renovating or just upgrading fixtures? We work with you or your builder to get the plumbing right first time.</p>
-            <ul class="ticks"><li>Tapware &amp; mixers</li><li>Toilet replacements</li><li>Vanities &amp; basins</li><li>Dishwasher connections</li><li>Rough-in &amp; fit-off</li><li>Water filters</li></ul>
-            <a href="contact.html" class="link-arrow">Book a free quote <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </div>
-      </div>
+    <section class="svc-list">
+      <article class="svc" id="burst">
+        <div class="code">PL-01<br>24/7</div>
+        <div><h2>Burst pipes &amp; flooding</h2><p>Turn off your water main first: it's usually beside the meter at your front boundary. Then call. We isolate the leak, repair it and help with the clean-up.</p></div>
+        <ul><li>Burst and split pipes</li><li>Failed flexible hoses</li><li>Sewer backups</li><li>Water main shut-offs</li></ul>
+        <div class="side"><img src="https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Water spraying from a broken tap" loading="lazy"><div class="price"><small>PRICE</small>Fixed on arrival</div></div>
+      </article>
+      <article class="svc" id="drains">
+        <div class="code">PL-02</div>
+        <div><h2>Blocked drains</h2><p>A camera shows exactly what's blocking the pipe, so we fix the cause, not just the symptom. Footage is yours to keep.</p></div>
+        <ul><li>CCTV camera inspection</li><li>High-pressure jetting</li><li>Tree root removal</li><li>Pipe relining, no digging</li></ul>
+        <div class="side"><img src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Plumber working on pipes under a sink" loading="lazy"><div class="price"><small>FROM</small>$189</div></div>
+      </article>
+      <article class="svc" id="hot-water">
+        <div class="code">PL-03</div>
+        <div><h2>Hot water</h2><p>Repair when it makes sense, honest advice when it's time to replace. We explain running costs for gas, electric and heat pump options.</p></div>
+        <ul><li>Same-day replacement</li><li>Gas, electric &amp; heat pump</li><li>Tempering valves</li><li>Rebate advice</li></ul>
+        <div class="side"><img src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Plumber fitting a hot water system" loading="lazy"><div class="price"><small>REPAIR FROM</small>$220</div></div>
+      </article>
+      <article class="svc" id="leaks">
+        <div class="code">PL-04</div>
+        <div><h2>Hidden leaks</h2><p>A sudden jump in your water bill usually means a hidden leak. Thermal and acoustic equipment finds it without tearing up floors.</p></div>
+        <ul><li>Water bill investigations</li><li>Under-slab leaks</li><li>Leaking showers</li><li>Pressure testing</li></ul>
+        <div class="side"><img src="https://images.unsplash.com/photo-1676210134050-6f12c6898395?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Plumber repairing a toilet" loading="lazy"><div class="price"><small>FROM</small>$290</div></div>
+      </article>
+      <article class="svc" id="taps">
+        <div class="code">PL-05</div>
+        <div><h2>Taps &amp; toilets</h2><p>Dripping taps and running toilets waste water and money. Most are fixed in under an hour with parts from the van.</p></div>
+        <ul><li>Washers &amp; cartridges</li><li>Cistern valves</li><li>New tapware</li><li>Toilet replacements</li></ul>
+        <div class="side"><img src="https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Dripping brass tap" loading="lazy"><div class="price"><small>FROM</small>$149</div></div>
+      </article>
+      <article class="svc" id="gas">
+        <div class="code">PL-06</div>
+        <div><h2>Gas fitting</h2><p>Licensed gasfitters for cooktops, heaters and leak testing, with a compliance certificate for every job.</p></div>
+        <ul><li>Cooktop &amp; oven installs</li><li>Heater servicing</li><li>Gas leak testing</li><li>Compliance certificates</li></ul>
+        <div class="side"><img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Gas and water pipes with valves" loading="lazy"><div class="price"><small>INSTALL FROM</small>$260</div></div>
+      </article>
     </section>
 
-    <section class="section bg-sand" id="faq">
-      <div class="container faq-wrap">
-        <div class="reveal">
-          <span class="eyebrow">FAQ</span>
-          <h2>Common questions</h2>
-          <p class="lead">Can't find your answer? Give us a call, we're happy to help.</p>
-          <a href="tel:0355500123" class="link-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 03 5550 0123</a>
-        </div>
-        <div class="faq reveal reveal-d1">
-          <details open><summary>Do you charge a call-out fee?</summary><p>No separate call-out fee. You get a fixed price for the job after we've found the problem, and you only pay if you approve it.</p></details>
-          <details><summary>How quickly can you get here in an emergency?</summary><p>For most of Melbourne's northern suburbs, we arrive within an hour, any time of day or night.</p></details>
-          <details><summary>Are your plumbers licensed?</summary><p>Yes. Every plumber is licensed with the Victorian Building Authority, and we carry full public liability insurance.</p></details>
-          <details><summary>What payment methods do you accept?</summary><p>Card, bank transfer and cash. Payment is due when the job is complete.</p></details>
-          <details><summary>Is your work guaranteed?</summary><p>All workmanship comes with a 12-month guarantee, and parts are covered by the manufacturer's warranty.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-sm">
-      <div class="container">
-        <div class="cta-band reveal">
-          <img class="bg" src="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="" loading="lazy">
-          <div>
-            <h2>Not sure what you need?</h2>
-            <p>Describe the problem and we'll tell you what it'll take, free.</p>
-          </div>
-          <div class="cta-actions">
-            <a href="contact.html" class="btn btn-dark">Get a free quote <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          </div>
+    <section class="callband">
+      <div class="wrap">
+        <h2>Not sure which job it is?</h2>
+        <div class="acts">
+          <a class="btn white" href="tel:0355500123">Call 03 5550 0123</a>
+          <a class="btn ghost" style="color:#fff;border-color:#fff" href="contact.html">Describe it online</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-about">
-          <a href="index.html" class="logo"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.5s6.5 7 6.5 12a6.5 6.5 0 0 1-13 0c0-5 6.5-12 6.5-12z"/></svg></span><span>Ironbark<small>PLUMBING CO.</small></span></a>
-          <p>Licensed, insured plumbers and gasfitters looking after homes and small businesses across Melbourne's north since 2010.</p>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-word" aria-hidden="true">IRONBARK</div>
+      <div class="foot-grid">
+        <div>
+          <h4>Emergency line</h4>
+          <ul><li><a href="tel:0355500123">03 5550 0123</a></li><li>24 hours, 7 days</li></ul>
         </div>
         <div>
-          <h4>Services</h4>
-          <ul>
-            <li><a href="services.html#emergency">Emergency plumbing</a></li>
-            <li><a href="services.html#drains">Blocked drains</a></li>
-            <li><a href="services.html#hot-water">Hot water</a></li>
-            <li><a href="services.html#leaks">Leak detection</a></li>
-            <li><a href="services.html#gas">Gas fitting</a></li>
-          </ul>
+          <h4>Depot</h4>
+          <ul><li>Coburg VIC 3058</li><li><a href="mailto:hello@example.com">hello@example.com</a></li></ul>
         </div>
         <div>
-          <h4>Company</h4>
-          <ul>
-            <li><a href="about.html">About us</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="contact.html">Get a quote</a></li>
-          </ul>
+          <h4>Site</h4>
+          <ul><li><a href="services.html">Prices &amp; services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Book a job</a></li></ul>
         </div>
         <div>
-          <h4>24/7 emergency line</h4>
-          <ul>
-            <li><a href="tel:0355500123" class="footer-phone">03 5550 0123</a></li>
-            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
-            <li>Coburg VIC 3058</li>
-          </ul>
+          <h4>Licensed</h4>
+          <ul><li>VBA licence 00000</li><li>ABN 00 000 000 000</li></ul>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>© <span data-year></span> Ironbark Plumbing Co. (demo) · ABN 00 000 000 000 · VBA licence 00000</span>
+      <div class="foot-bottom">
+        <span>© <span data-year></span> Ironbark Plumbing Co. (demo)</span>
         <span>Fictional business for portfolio purposes · Photos from Unsplash</span>
       </div>
     </div>
   </footer>
-
-  <div class="mobile-call">
-    <a href="tel:0355500123" class="btn btn-primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call now</a>
-    <a href="contact.html" class="btn btn-light">Free quote</a>
+  <div class="actionbar">
+    <a href="tel:0355500123" class="a1">Call now</a>
+    <a href="contact.html" class="a2">Book a job</a>
   </div>
-
   <script src="script.js"></script>
 </body>
 </html>
