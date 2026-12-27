@@ -396,3 +396,8 @@ p { margin: 0 0 1em; }
 .hero .reveal-d1, .page-hero .reveal-d1 { animation-delay: .12s; }
 .hero .reveal-d2, .page-hero .reveal-d2 { animation-delay: .24s; }
 .hero .reveal-d3, .page-hero .reveal-d3 { animation-delay: .36s; }
+
+/* Phones: darker, even overlay so hero text stays readable over any photo */
+@media (max-width: 860px) {
+  .hero::before, .page-hero::before { background: linear-gradient(180deg, rgba(var(--overlay-rgb, 8,17,28),.86) 0%, rgba(var(--overlay-rgb, 8,17,28),.72) 100%); }
+}
